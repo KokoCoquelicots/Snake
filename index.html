@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module" src="/src/main.js" defer></script>
+    <title>Vite App</title>
+  </head>
+    <body>
+      <div id="app">
+        <h1>Snake</h1>
+        <h2>Score: <span id="score">0</span></h2>
+        <canvas id="terrain" width="400" height="400"></canvas>
+        <div id="game-over">Game Over</div>
+        <div id="controls">
+          <button id="play">Jouer</button>
+          <button id="pause" style="display: none;">Pause</button>
+        </div>
+      </div>
+      <div id="palette">
+        <div class="color-option">
+          <i>🎨</i>
+          <div class="color" style="background-color: #FFB6C1;" data-color="#FFB6C1"></div>
+          <div class="preview" style="background-color: #FFB6C1;"></div>
+        </div>
+        <div class="color-option">
+          <i>🎨</i>
+          <div class="color" style="background-color: #87CEFA;" data-color="#87CEFA"></div>
+          <div class="preview" style="background-color: #87CEFA;"></div>
+        </div>
+        <div class="color-option">
+          <i>🎨</i>
+          <div class="color" style="background-color: #98FB98;" data-color="#98FB98"></div>
+          <div class="preview" style="background-color: #98FB98;"></div>
+        </div>
+        <div class="color-option">
+          <i>🎨</i>
+          <div class="color" style="background-color: #FFD700;" data-color="#FFD700"></div>
+          <div class="preview" style="background-color: #FFD700;"></div>
+        </div>
+        <div class="color-option">
+          <i>🎨</i>
+          <div class="color" style="background-color: #FFA07A;" data-color="#FFA07A"></div>
+          <div class="preview" style="background-color: #FFA07A;"></div>
+        </div>
+        <div class="color-option">
+          <i>🎨</i>
+          <div class="color" style="background-color: #9370DB;" data-color="#9370DB"></div>
+          <div class="preview" style="background-color: #9370DB;"></div>
+        </div>
+        <div class="color-option">
+          <i>🎨</i>
+          <div class="color" style="background-color: #20B2AA;" data-color="#20B2AA"></div>
+          <div class="preview" style="background-color: #20B2AA;"></div>
+        </div>
+        <div class="color-option">
+          <i>💬</i>
+          <p class="palette-info">Votre couleur sera appliquée après une nouvelle partie, <br> ou si vous mangez une pomme !</p>
+        </div>
+      </div>
+    </body>
+</html>
