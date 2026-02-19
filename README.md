@@ -20,7 +20,7 @@ Ce projet est un jeu vidéo simple développé en JavaScript, où deux serpents 
    npm install
    ```
 3. Lancez :
-```bash
+   ```bash
    npm run dev
    ```
  dans votre terminal pour jouer.
